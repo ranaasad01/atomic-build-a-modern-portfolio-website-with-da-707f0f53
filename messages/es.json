@@ -1,0 +1,17 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "about": "Acerca de",
+    "projects": "Proyectos",
+    "skills": "Habilidades",
+    "contact": "Contacto",
+    "cta": "Contratarme"
+  },
+  "footer": {
+    "tagline": "Desarrollador Creativo. Construyendo cosas que importan con código y artesanía.",
+    "navigation": "Navegación",
+    "connect": "Conectar",
+    "copyright": "© 2024 Alex Mercer. Todos los derechos reservados.",
+    "backToTop": "Volver arriba"
+  }
+}

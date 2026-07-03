@@ -1,0 +1,17 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "projects": "Projects",
+    "skills": "Skills",
+    "contact": "Contact",
+    "cta": "Hire Me"
+  },
+  "footer": {
+    "tagline": "Creative Developer. Building things that matter with code and craft.",
+    "navigation": "Navigation",
+    "connect": "Connect",
+    "copyright": "© 2024 Alex Mercer. All rights reserved.",
+    "backToTop": "Back to top"
+  }
+}
